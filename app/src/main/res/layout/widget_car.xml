@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Transparent widget: padlock above the floating car photo (battery and range are drawn into the
+     photo by WidgetArt), status line underneath, small digital key button in the corner. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="4dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center_horizontal"
+        android:orientation="vertical">
+
+        <ImageView
+            android:id="@+id/btn_toggle"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="@drawable/widget_lock_unknown"
+            android:contentDescription="Lock or unlock"
+            android:padding="9dp"
+            android:src="@drawable/ic_lock" />
+
+        <ImageView
+            android:id="@+id/car"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:contentDescription="Car: open the app"
+            android:scaleType="fitCenter"
+            android:src="@drawable/car_im6_side" />
+
+        <TextView
+            android:id="@+id/status"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:fontFamily="sans-serif-medium"
+            android:letterSpacing="0.04"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp"
+            android:paddingBottom="2dp"
+            android:shadowColor="#B0000000"
+            android:shadowDy="1"
+            android:shadowRadius="4"
+            android:singleLine="true"
+            android:text="Tap to sign in"
+            android:textColor="@color/sky_steel"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+    <ImageView
+        android:id="@+id/btn_key"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:layout_gravity="top|end"
+        android:background="@drawable/widget_key_bg"
+        android:contentDescription="Digital key: open MG i-SMART"
+        android:padding="7dp"
+        android:src="@drawable/ic_key" />
+</FrameLayout>

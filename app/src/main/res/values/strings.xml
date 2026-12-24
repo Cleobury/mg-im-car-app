@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MG Car Keys</string>
+    <string name="widget_description">Lock and unlock your MG from the homescreen</string>
+    <string name="setup_intro">Sign in with your MG iSmart account. Your password is stored encrypted on this phone only and is sent only to MG\'s own servers. This uses an unofficial API, so it may stop working if MG changes things.</string>
+</resources>

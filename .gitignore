@@ -1,0 +1,22 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+captures/
+.kotlin/
+
+# Built APK copy
+*.apk
+
+# Local only: your own car picture and icon, and working notes
+app/src/debug/res/
+private/
+CLAUDE.md
+CLAUDE.local.md
+.claude/
+
+# Signing keys
+*.jks
+*.keystore

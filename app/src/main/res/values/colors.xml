@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The car's colours: blue paint, black trim, orange calipers. Keep in sync with ui/Theme.kt. -->
+    <color name="sky_steel">#FF8CBDEB</color>
+    <color name="steel">#FF5687AB</color>
+    <color name="caliper">#FFFF7A2F</color>
+    <color name="trim">#FF0A0F15</color>
+    <color name="trim_raised">#FF181C21</color>
+</resources>

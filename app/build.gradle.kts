@@ -29,10 +29,13 @@ android {
     buildTypes {
         release {
             isMinifyEnabled = false
-            // Personal sideloaded app: sign release with the debug key so it installs directly.
+            // Signed with this computer's debug key, so a release and a debug build can update each other.
             signingConfig = signingConfigs.getByName("debug")
         }
     }
+
+    // The licence texts of the code and font we include travel inside the APK too.
+    sourceSets["main"].assets.srcDir(rootProject.file("licenses"))
 
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17

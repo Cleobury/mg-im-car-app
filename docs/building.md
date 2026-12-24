@@ -22,7 +22,21 @@ adb install -r app/build/outputs/apk/debug/app-debug.apk
 
 You can also copy the file to the phone and open it there. Android will ask you to allow installs from that app.
 
-Builds from different computers are signed with different debug keys. To switch between them you have to uninstall first, which clears the efficiency log.
+Builds from different computers are signed with different keys. To switch between your own build and the one in Releases, you have to uninstall first, which clears the sign-in, settings and efficiency log.
+
+## Build a release
+
+```
+./gradlew testDebugUnitTest assembleRelease
+```
+
+The app is written to `app/build/outputs/apk/release/app-release.apk`. It is signed with your computer's debug key (`debug.keystore` in the `.android` folder of your home folder). Keep a private backup of that file: without it, you can't publish updates that install over earlier versions. Never commit it.
+
+For each release:
+
+1. Raise `versionCode` and `versionName` in `app/build.gradle.kts`.
+2. Run the tests and build from a clean checkout.
+3. Create a GitHub release tagged `v<version>`, attach the APK, and put its SHA-256 in the notes.
 
 ## Test
 

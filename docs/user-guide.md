@@ -1,5 +1,19 @@
 # User guide
 
+## Install
+
+You need Android 12 or newer.
+
+1. On your phone, open [Releases](https://github.com/Cleobury/mg-im-car-app/releases) and download the `.apk` file from the newest one.
+2. Open the file. If Android asks, allow your browser or file app to install apps.
+3. Google Play Protect may warn that it doesn't know the app, because it isn't from the Play Store. Install it only if you're happy with that.
+
+**To check the download**, compare its SHA-256 with the one in the release notes. On Windows, use `Get-FileHash <file>` in PowerShell.
+
+**To update**, install the newer APK over the old one. Your sign-in, settings and efficiency log are kept. The app doesn't check for updates itself.
+
+If Android says the app conflicts with an existing one, the installed copy was built on a different computer. You have to uninstall it first, which clears the sign-in, settings and efficiency log.
+
 ## Sign in
 
 1. Open the app. The first screen is Settings.

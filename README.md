@@ -29,7 +29,11 @@ It has been used with one car, a UK MG IM6. Other MG models on the iSmart servic
 
 ## Get started
 
-There is no ready-made download. [Build the app](docs/building.md), install it on a phone with Android 12 or newer, and sign in with your iSmart account.
+1. On a phone with Android 12 or newer, download the APK from [Releases](https://github.com/Cleobury/mg-im-car-app/releases).
+2. Open it and [install it](docs/user-guide.md#install).
+3. Sign in with your iSmart account.
+
+You can also [build it yourself](docs/building.md).
 
 MG allows one sign-in per account, so this app and the official one can sign each other out. See [signing in](docs/user-guide.md#sign-in).
 
